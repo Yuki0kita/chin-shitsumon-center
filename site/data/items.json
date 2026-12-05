@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T10:52:31+00:00",
+ "updated_at": "2026-12-05T03:13:00+00:00",
  "source": "参議院・衆議院 質問主意書情報",
  "items": [
   {
@@ -90,13 +90,13 @@
    "title": "学校徴収金の管理及び校長等による私費での補填に関する質問主意書",
    "submitter": "石垣 のりこ君",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222033.htm",
-   "answer_url": "",
-   "has_answer": false,
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222033.htm",
+   "has_answer": true,
    "q_excerpt": "",
-   "a_excerpt": "",
+   "a_excerpt": "お尋ねについては、様々な事情を考慮して個別具体的に判断されるものであることから、一概にお答えすることは困難である。御指摘の「保護者の未納によって学校徴収金に不足が生じ、業者への支払が困難となった場合」における対応の在り方については、各地方公共団体において個別具体的な事情により判断されるべきものであることから、お尋ねについて一概にお答えすることは困難であるが、一般論として、当該場合において、「不足額」については「保護者」が負担すべきもので…",
    "score": 0,
-   "reply": "",
-   "reply_tag": ""
+   "reply": "お答えするのは…むずかしいです",
+   "reply_tag": "回答困難"
   },
   {
    "id": "h-222-33",
@@ -122,10 +122,10 @@
    "title": "帰化及び永住許可等の審査の厳格化及び在留許可手数料の引上げによる外国人の定着及び地域社会への影響に関する質問主意書",
    "submitter": "ながえ 孝子君",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222032.htm",
-   "answer_url": "",
-   "has_answer": false,
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222032.htm",
+   "has_answer": true,
    "q_excerpt": "",
-   "a_excerpt": "",
+   "a_excerpt": "御指摘の「日本社会への融和の判断において原則として十年以上の在留を求める」という「帰化審査の運用変更」については、令和八年四月十四日の参議院法務委員会において、政府参考人が「今回の見直しは、申請者が国籍法の定める五年以上の住所要件、住所条件を満たしていることを前提とした上で、運用上、原則として十年以上在留し、日本社会に融和していることを必要としたものでございます」と答弁したとおりであり、国籍法（昭和二十五年法律第百四十七号）第五条第一項…",
    "score": 0,
    "reply": "",
    "reply_tag": ""
@@ -154,13 +154,13 @@
    "title": "ミャンマーに係る金融活動作業部会（ＦＡＴＦ）の「行動要請対象の高リスク国・地域」指定をめぐる政府の対応に関する質問主意書",
    "submitter": "石橋 通宏君",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222031.htm",
-   "answer_url": "",
-   "has_answer": false,
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222031.htm",
+   "has_answer": true,
    "q_excerpt": "",
-   "a_excerpt": "",
+   "a_excerpt": "「１　リストからの除外」についてのお尋ねについては、令和八年十一月五日の参議院外交防衛委員会において、政府参考人が「日本政府がミャンマーをＦＡＴＦのブラックリストから除外するよう働きかけたという事実はございません。」と答弁しているとおりであり、また、「２　ＥＤＤ要請の解除又は緩和」、「３　いわゆるグレーリスト（監視強化国・地域）への移行」及び「４　対抗措置の検討の先送り又は行動計画の期限の延長」についてのお尋ねについては、これらを明らか…",
    "score": 0,
-   "reply": "",
-   "reply_tag": ""
+   "reply": "検討します",
+   "reply_tag": "検討中"
   },
   {
    "id": "h-222-31",
