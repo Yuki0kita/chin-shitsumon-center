@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:20:48+00:00",
+ "updated_at": "2026-12-09T06:16:34+00:00",
  "source": "参議院・衆議院 質問主意書情報",
  "items": [
   {
@@ -138,10 +138,10 @@
    "title": "旅館業施設の管理及び行政機関の連携に関する質問主意書",
    "submitter": "小西 洋之君",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222035.htm",
-   "answer_url": "",
-   "has_answer": false,
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222035.htm",
+   "has_answer": true,
    "q_excerpt": "",
-   "a_excerpt": "",
+   "a_excerpt": "「旅館業における衛生等管理要領の改正（令和七年三月十一日付）に関するＦＡＱ」（令和七年三月十一日付け厚生労働省健康・生活衛生局生活衛生課事務連絡別紙。以下「ＦＡＱ」という。）において、「緊急時の駆けつけ等の業務の一部について、当該業務に係る業者等（以下「委託業者等」という。）に委託することは可能であるが、緊急時における迅速な対応が確実に行われるよう、以下の措置が講じられている必要がある」とした上で、当該措置として「営業者において、委託業…",
    "score": 0,
    "reply": "",
    "reply_tag": ""
@@ -170,13 +170,13 @@
    "title": "日本国内から海外の予測市場を利用する行為と賭博罪の成否に関する質問主意書",
    "submitter": "小西 洋之君",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222034.htm",
-   "answer_url": "",
-   "has_answer": false,
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222034.htm",
+   "has_answer": true,
    "q_excerpt": "",
-   "a_excerpt": "",
+   "a_excerpt": "刑法（明治四十年法律第四十五号）第百八十五条の「賭博」とは、偶然の勝負に関し財物の得喪を争うことをいうと解されている。御指摘の「平成二十五年答弁書」一から三までについて「で示された一般論」は、御指摘の「オンラインカジノを利用する行為」に「当てはまる」ことまでを述べたものではないことから、「一般論は同様に当てはまるか」とのお尋ねについてお答えすることは困難であるが、いずれにせよ、犯罪の成否については、捜査機関が収集した証拠に基づいて個々に…",
    "score": 0,
-   "reply": "",
-   "reply_tag": ""
+   "reply": "お答えするのは…むずかしいです",
+   "reply_tag": "回答困難"
   },
   {
    "id": "h-222-34",
