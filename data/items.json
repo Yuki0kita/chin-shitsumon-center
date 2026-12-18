@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:58:59+00:00",
+ "updated_at": "2026-12-18T01:04:53+00:00",
  "source": "参議院・衆議院 質問主意書情報",
  "items": [
   {
@@ -195,6 +195,22 @@
    "reply_tag": ""
   },
   {
+   "id": "h-222-47",
+   "house": "衆議院",
+   "session": 222,
+   "number": 47,
+   "title": "フリースクールを利用する児童生徒の実態把握及び経済的支援に関する質問主意書",
+   "submitter": "小川淳也君",
+   "question_url": "",
+   "answer_url": "",
+   "has_answer": false,
+   "q_excerpt": "",
+   "a_excerpt": "",
+   "score": 0,
+   "reply": "",
+   "reply_tag": ""
+  },
+  {
    "id": "s-222-46",
    "house": "参議院",
    "session": 222,
@@ -211,6 +227,22 @@
    "reply_tag": ""
   },
   {
+   "id": "h-222-46",
+   "house": "衆議院",
+   "session": 222,
+   "number": 46,
+   "title": "放課後等デイサービスの利用者負担上限月額の見直しに関する質問主意書",
+   "submitter": "小川淳也君",
+   "question_url": "",
+   "answer_url": "",
+   "has_answer": false,
+   "q_excerpt": "",
+   "a_excerpt": "",
+   "score": 0,
+   "reply": "",
+   "reply_tag": ""
+  },
+  {
    "id": "s-222-45",
    "house": "参議院",
    "session": 222,
@@ -218,6 +250,22 @@
    "title": "選択的夫婦別氏制度導入の停滞に関する質問主意書",
    "submitter": "牧山 ひろえ君",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222045.htm",
+   "answer_url": "",
+   "has_answer": false,
+   "q_excerpt": "",
+   "a_excerpt": "",
+   "score": 0,
+   "reply": "",
+   "reply_tag": ""
+  },
+  {
+   "id": "h-222-45",
+   "house": "衆議院",
+   "session": 222,
+   "number": 45,
+   "title": "低所得の共働き世帯における被用者社会保険の被扶養者認定基準の見直しに関する質問主意書",
+   "submitter": "小川淳也君",
+   "question_url": "",
    "answer_url": "",
    "has_answer": false,
    "q_excerpt": "",
